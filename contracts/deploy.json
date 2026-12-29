@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "SuyaCountdown936e",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
